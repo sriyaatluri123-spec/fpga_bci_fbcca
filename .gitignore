@@ -1,0 +1,57 @@
+# Vivado
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.Xil/
+*.jou
+*.log
+*.str
+*.debug
+webtalk*
+vivado_pid*
+tight_setup_hold_pins.txt
+*.pb
+*.wdb
+*.wcfg.bak
+xsim.dir/
+xvlog.pb
+xelab.pb
+xsc.pb
+*.vcd
+*.saif
+
+# Bitstreams
+*.bit
+*.ltx
+*.mcs
+*.bin
+*.prm
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# MATLAB
+*.asv
+*.m~
+slprj/
+*.slxc
+*.mex*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local dumps
+*.tmp
+*.bak
+golden_ref_data/
+benchmark_datasets/
